@@ -1,0 +1,56 @@
+@charset "UTF-8";
+/* ============================================================
+   Dark Mode - Overrides
+   ============================================================ */
+
+[data-theme="dark"] {
+    --bg-primary: #0a0a0a;
+    --bg-secondary: #111111;
+    --bg-card: #1a1a1a;
+    --bg-elevated: #222222;
+    --bg-input: #1a1a1a;
+    --text-primary: #ffffff;
+    --text-secondary: #a0a0a0;
+    --text-muted: #666666;
+    --border-color: #2a2a2a;
+    --shadow-color: rgba(0, 0, 0, 0.5);
+    --shadow-elevated: rgba(0, 0, 0, 0.7);
+}
+
+[data-theme="dark"] .navbar {
+    background: linear-gradient(180deg, rgba(10,10,10,0.98) 0%, rgba(10,10,10,0.9) 100%);
+    border-bottom-color: rgba(255,255,255,0.03);
+}
+
+[data-theme="dark"] .search-box input {
+    background: #111;
+    border-color: #333;
+}
+
+[data-theme="dark"] .search-box input:focus {
+    background: #1a1a1a;
+}
+
+[data-theme="dark"] .hero-banner {
+    background-blend-mode: overlay;
+}
+
+[data-theme="dark"] .footer {
+    background: #050505;
+}
+
+[data-theme="dark"] .profile-stat {
+    background: var(--bg-card);
+}
+
+[data-theme="dark"] .episode-card {
+    background: var(--bg-card);
+}
+
+[data-theme="dark"] .auth-card {
+    background: var(--bg-card);
+}
+
+[data-theme="dark"] .season-banner {
+    background-blend-mode: overlay;
+}
